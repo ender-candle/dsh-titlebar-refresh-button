@@ -1,0 +1,5 @@
+# Client-only bundle: the row exists so the Client module loads; the Host half
+# in index.js registers nothing.
+- insert:
+    - id: titlebar-refresh-button
+      name: '@local/dsh-titlebar-refresh-button'

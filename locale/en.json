@@ -1,0 +1,8 @@
+{
+  "meta": {
+    "title": "Title bar refresh button",
+    "description": "Adds a Refresh page button to the right of Edit in the Windows desktop caption menu. Click it to reload the current page."
+  },
+  "reload": "Refresh page",
+  "reloadHint": "Reload the current page. Unsaved input will be lost."
+}
